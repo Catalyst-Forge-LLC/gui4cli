@@ -7,11 +7,10 @@ export default defineFilepressConfig({
 	lede: "Desktop form for an existing Node.js CLI",
 	url: 'https://gui4cli.dev',
 	author: 'Catalyst Forge LLC',
-	logo: '/logo.png',
+	logo: null,
 	ogImage: '/og.png',
 	homePage: 'about',
 	nav: [
-		{ label: 'Home', href: '/' },
 		{ label: 'Docs', href: '/docs' },
 		{ label: 'Install', href: '/docs/install' },
 		{ label: 'npm', href: 'https://www.npmjs.com/package/gui4cli' },
