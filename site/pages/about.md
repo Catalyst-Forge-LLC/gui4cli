@@ -98,6 +98,6 @@ File and directory fields are text paths. There is no native picker yet.
   <a class="cta cta-primary" href="/docs/install">Get started</a>
 </div>
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com).
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/).
 
 <script src="/form.js" defer></script>
